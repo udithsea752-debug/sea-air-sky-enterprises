@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sea Air Sky Enterprises | Pharmaceutical & Surgical Merchant Exporter</title>
+    <style>
+        :root {
+            --primary: #0b4f6c;
+            --primary-dark: #063549;
+            --secondary: #01baef;
+            --accent: #25d366;
+            --light-bg: #f4f8fa;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --white: #ffffff;
+            --border: #e2e8f0;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        /* Top Bar */
+        .top-bar {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 8px 5%;
+            font-size: 0.85rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .top-bar-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        /* Header & Navigation */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .logo {
+            display: flex;
+            flex-direction: column;
+        }
+        .logo-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: 0.5px;
+        }
+        .logo-sub {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 22px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        nav ul li a {
+            font-weight: 600;
+            color: var(--text-dark);
+            transition: color 0.2s;
+        }
+        nav ul li a:hover {
+            color: var(--secondary);
+        }
+        .header-cta {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .btn-whatsapp {
+            background-color: var(--accent);
+            color: var(--white);
+            padding: 9px 16px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: opacity 0.2s;
+        }
+        .btn-whatsapp:hover {
+            opacity: 0.9;
+        }
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 9px 18px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            display: inline-block;
+            text-align: center;
+        }
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+        }
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #e6f2f8 0%, #f8fbfd 100%);
+            padding: 60px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .hero-content {
+            flex: 1 1 500px;
+        }
+        .hero-badge {
+            display: inline-block;
+            background-color: #d0eaf7;
+            color: var(--primary);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+        .hero p {
+            font-size: 1.08rem;
+            color: var(--text-muted);
+            margin-bottom: 26px;
+            max-width: 600px;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .btn-outline {
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            padding: 9px 18px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            background: transparent;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: var(--white);
+        }
+        .hero-visual {
+            flex: 1 1 380px;
+            background: var(--white);
+            padding: 28px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(11,79,108,0.1);
+            border: 1px solid var(--border);
+        }
+        .hero-visual h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--light-bg);
+            padding-bottom: 10px;
+        }
+        .logistics-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            text-align: center;
+            margin-bottom: 18px;
+        }
+        .logistics-card {
+            background: var(--light-bg);
+            padding: 14px 8px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+        }
+        .logistics-card strong {
+            display: block;
+            color: var(--primary-dark);
+            font-size: 0.95rem;
+            margin-top: 4px;
+        }
+        /* Trust Strip */
+        .trust-strip {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 16px 5%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        /* Section General */
+        section {
+            padding: 60px 5%;
+        }
+        .section-header {
+            text-align: center;
+            max-width: 760px;
+            margin: 0 auto 35px auto;
+        }
+        .section-header h2 {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+        }
+        .section-header p {
+            color: var(--text-muted);
+        }
+        /* Search & Filter Controls */
+        .catalog-controls {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 35px;
+        }
+        .search-box {
+            width: 100%;
+            max-width: 480px;
+            padding: 11px 16px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.95rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            padding: 8px 18px;
+            border-radius: 25px;
+            border: 1px solid var(--border);
+            background: var(--white);
+            color: var(--text-dark);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+        /* Product Grid - All 20 Items Visible */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+            gap: 22px;
+        }
+        .product-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .product-card.hidden {
+            display: none;
+        }
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+        .product-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .product-cat {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--primary);
+            background: #e0f2fe;
+            padding: 3px 8px;
+            border-radius: 4px;
+            letter-spacing: 0.5px;
+        }
+        .product-num {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--text-muted);
+        }
+        .product-title {
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+        }
+        .product-spec {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--light-bg);
+            padding-top: 12px;
+            gap: 8px;
+        }
+        .product-code {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+        .product-actions {
+            display: flex;
+            gap: 6px;
+        }
+        .btn-inquire-sm {
+            background-color: var(--accent);
+            color: var(--white);
+            padding: 6px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .btn-email-sm {
+            background-color: var(--light-bg);
+            color: var(--primary);
+            padding: 6px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .btn-email-sm:hover {
+            background-color: var(--primary);
+            color: var(--white);
+        }
+        /* Compliance & Export Capabilities */
+        .compliance-bg {
+            background-color: var(--light-bg);
+        }
+        .compliance-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+        .compliance-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        }
+        .compliance-card h3 {
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+            font-size: 1.15rem;
+        }
+        .compliance-card p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+        /* Contact & Inquiry Section */
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 36px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+        }
+        .contact-info h3 {
+            color: var(--primary-dark);
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        .contact-detail {
+            margin-bottom: 16px;
+        }
+        .contact-detail strong {
+            display: block;
+            color: var(--primary);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            margin-bottom: 2px;
+        }
+        .contact-cta-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        .contact-form form {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .contact-form input, .contact-form select, .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 0.95rem;
+        }
+        .form-btn-row {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .form-btn-row button {
+            flex: 1 1 180px;
+        }
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: #cbd5e1;
+            padding: 50px 5% 25px 5%;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            margin-bottom: 35px;
+        }
+        .footer-col h4 {
+            color: var(--white);
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        .footer-col ul {
+            list-style: none;
+        }
+        .footer-col ul li {
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+        /* Floating WhatsApp Button */
+        .float-wa {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background-color: var(--accent);
+            color: var(--white);
+            padding: 13px 18px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            box-shadow: 0 6px 18px rgba(37, 211, 102, 0.4);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <span>Location: Nilakkottai, Dindigul, Tamil Nadu, India</span>
+        <div class="top-bar-links">
+            <span>Email: <a href="mailto:seaairskyenterprises@gmail.com"><strong>seaairskyenterprises@gmail.com</strong></a></span>
+            <span>WhatsApp / Phone: <a href="tel:+917904983451"><strong>+91 79049 83451</strong></a></span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <span class="logo-title">SEA AIR SKY ENTERPRISES</span>
+            <span class="logo-sub">Pharmaceutical &amp; Surgical Merchant Exporters</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">20 Export Products</a></li>
+                <li><a href="#compliance">Quality &amp; Export</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="header-cta">
+            <a href="https://wa.me/917904983451?text=Hello%20Sea%20Air%20Sky%20Enterprises,%20I%20would%20like%20to%20inquire%20about%20your%20pharmaceutical%20and%20surgical%20export%20products." target="_blank" rel="noopener noreferrer" class="btn-whatsapp">WhatsApp: +91 79049 83451</a>
+            <a href="mailto:seaairskyenterprises@gmail.com?subject=Export%20Product%20Inquiry%20-%20Sea%20Air%20Sky%20Enterprises" class="btn-primary">Email Us</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">Licensed Merchant Exporter • Nilakkottai, Tamil Nadu</span>
+            <h1>Global Pharmaceutical &amp; Surgical Export Solutions</h1>
+            <p>Sea Air Sky Enterprises supplies quality-assured Tablets, Capsules, Syrups, Ointments, and Surgical Items from Nilakkottai, Dindigul, Tamil Nadu, India to international buyers via Sea, Air, and Land freight.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn-primary">View All 20 Export Products</a>
+                <a href="https://wa.me/917904983451?text=Hello%20Sea%20Air%20Sky%20Enterprises,%20please%20share%20your%2020-product%20export%20catalog%20and%20FOB/CIF%20pricing." target="_blank" rel="noopener noreferrer" class="btn-outline">Chat on WhatsApp</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <h3>Multi-Modal Export Logistics</h3>
+            <div class="logistics-grid">
+                <div class="logistics-card">
+                    <div>SEA FREIGHT</div>
+                    <strong>FCL / LCL Containers</strong>
+                </div>
+                <div class="logistics-card">
+                    <div>AIR CARGO</div>
+                    <strong>Express Dispatch</strong>
+                </div>
+                <div class="logistics-card">
+                    <div>LAND TRANSIT</div>
+                    <strong>Port &amp; Border Delivery</strong>
+                </div>
+            </div>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;">Complete export documentation support including Certificate of Analysis (COA), Certificate of Origin (COO), Commercial Invoice, Packing List, and Drug License compliance.</p>
+            <p style="font-size: 0.88rem; color: var(--primary-dark);"><strong>Direct Export Desk:</strong> seaairskyenterprises@gmail.com | +91 79049 83451</p>
+        </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <div class="trust-strip">
+        <span>Wholesale Drug Licensed Exporter</span>
+        <span>WHO-GMP Sourced Formulations</span>
+        <span>20 Core Pharma &amp; Surgical Products</span>
+        <span>Global Sea, Air &amp; Land Dispatch</span>
+    </div>
+
+    <!-- 20 Products Portfolio Section -->
+    <section id="products">
+        <div class="section-header">
+            <h2>Our 20 Core Export Products</h2>
+            <p>All 20 ready-to-export items across Tablets, Capsules, Syrups, Ointments, and Surgical Consumables are listed below. Filter by category or inquire directly via WhatsApp or Email.</p>
+        </div>
+
+        <div class="catalog-controls">
+            <input type="text" id="productSearch" class="search-box" placeholder="Search by product name, composition, or code (e.g., Paracetamol, Gloves, SAS-TAB)..." onkeyup="applyFilters()">
+            <div class="filter-tabs">
+                <button type="button" class="filter-btn active" onclick="setCategory('all', this)">All 20 Products</button>
+                <button type="button" class="filter-btn" onclick="setCategory('Tablets', this)">Tablets (4)</button>
+                <button type="button" class="filter-btn" onclick="setCategory('Capsules', this)">Capsules (4)</button>
+                <button type="button" class="filter-btn" onclick="setCategory('Syrups', this)">Syrups (4)</button>
+                <button type="button" class="filter-btn" onclick="setCategory('Ointments', this)">Ointments (4)</button>
+                <button type="button" class="filter-btn" onclick="setCategory('Surgicals', this)">Surgicals (4)</button>
+            </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Item 1 -->
+            <div class="product-card" data-category="Tablets">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Tablets</span><span class="product-num">#01 / 20</span></div>
+                    <div class="product-title">Paracetamol Tablets IP/BP 500mg</div>
+                    <div class="product-spec">Analgesic &amp; Antipyretic • Blister Pack 10x10 Tablets • Export Carton</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-TAB-01</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2001.%20Paracetamol%20Tablets%20500mg%20(SAS-TAB-01)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Paracetamol%20Tablets%20500mg%20(SAS-TAB-01)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="product-card" data-category="Tablets">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Tablets</span><span class="product-num">#02 / 20</span></div>
+                    <div class="product-title">Azithromycin Tablets IP/BP 500mg</div>
+                    <div class="product-spec">Macrolide Antibiotic • Alu-Alu / Blister 10x3 Tablets • Export Grade</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-TAB-02</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2002.%20Azithromycin%20Tablets%20500mg%20(SAS-TAB-02)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Azithromycin%20Tablets%20500mg%20(SAS-TAB-02)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="product-card" data-category="Tablets">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Tablets</span><span class="product-num">#03 / 20</span></div>
+                    <div class="product-title">Metformin Hydrochloride Tablets 500mg</div>
+                    <div class="product-spec">Anti-Diabetic Formulation • Blister Pack 10x10 Tablets • Moisture Protected</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-TAB-03</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2003.%20Metformin%20Tablets%20500mg%20(SAS-TAB-03)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Metformin%20Tablets%20500mg%20(SAS-TAB-03)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="product-card" data-category="Tablets">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Tablets</span><span class="product-num">#04 / 20</span></div>
+                    <div class="product-title">Cetirizine Hydrochloride Tablets 10mg</div>
+                    <div class="product-spec">Anti-Allergic / Antihistamine • Blister Pack 10x10 Tablets • High Stability</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-TAB-04</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2004.%20Cetirizine%20Tablets%2010mg%20(SAS-TAB-04)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Cetirizine%20Tablets%2010mg%20(SAS-TAB-04)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="product-card" data-category="Capsules">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Capsules</span><span class="product-num">#05 / 20</span></div>
+                    <div class="product-title">Amoxicillin Capsules IP/BP 500mg</div>
+                    <div class="product-spec">Broad-Spectrum Antibiotic • Hard Gelatin Capsules 10x10 • Foil Blister</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-CAP-05</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2005.%20Amoxicillin%20Capsules%20500mg%20(SAS-CAP-05)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Amoxicillin%20Capsules%20500mg%20(SAS-CAP-05)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="product-card" data-category="Capsules">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Capsules</span><span class="product-num">#06 / 20</span></div>
+                    <div class="product-title">Omeprazole Gastro-Resistant Capsules 20mg</div>
+                    <div class="product-spec">Proton Pump Inhibitor • Enteric Coated Pellets • Alu-Alu 10x10 Pack</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-CAP-06</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2006.%20Omeprazole%20Capsules%2020mg%20(SAS-CAP-06)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Omeprazole%20Capsules%2020mg%20(SAS-CAP-06)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="product-card" data-category="Capsules">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Capsules</span><span class="product-num">#07 / 20</span></div>
+                    <div class="product-title">Doxycycline Hyclate Capsules 100mg</div>
+                    <div class="product-spec">Tetracycline Antibiotic • Blister Pack 10x10 Capsules • Export Standard</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-CAP-07</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2007.%20Doxycycline%20Capsules%20100mg%20(SAS-CAP-07)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Doxycycline%20Capsules%20100mg%20(SAS-CAP-07)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="product-card" data-category="Capsules">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Capsules</span><span class="product-num">#08 / 20</span></div>
+                    <div class="product-title">Multivitamin &amp; Mineral Softgel Capsules</div>
+                    <div class="product-spec">Nutritional Supplement • Soft Gelatin 10x10 Blister • Custom Labeling</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-CAP-08</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2008.%20Multivitamin%20Softgel%20Capsules%20(SAS-CAP-08)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Multivitamin%20Softgel%20Capsules%20(SAS-CAP-08)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="product-card" data-category="Syrups">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Syrups</span><span class="product-num">#09 / 20</span></div>
+                    <div class="product-title">Dextromethorphan Cough Syrup 100ml</div>
+                    <div class="product-spec">Antitussive &amp; Expectorant • Amber PET/Glass Bottle with Measuring Cap</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-SYR-09</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2009.%20Dextromethorphan%20Cough%20Syrup%20100ml%20(SAS-SYR-09)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Dextromethorphan%20Cough%20Syrup%20100ml%20(SAS-SYR-09)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 10 -->
+            <div class="product-card" data-category="Syrups">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Syrups</span><span class="product-num">#10 / 20</span></div>
+                    <div class="product-title">Paracetamol Pediatric Oral Suspension 60ml</div>
+                    <div class="product-spec">Pediatric Antipyretic • 120mg/5ml &amp; 250mg/5ml • Tamper-Evident Seal</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-SYR-10</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2010.%20Paracetamol%20Pediatric%20Suspension%2060ml%20(SAS-SYR-10)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Paracetamol%20Pediatric%20Suspension%2060ml%20(SAS-SYR-10)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 11 -->
+            <div class="product-card" data-category="Syrups">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Syrups</span><span class="product-num">#11 / 20</span></div>
+                    <div class="product-title">Vitamin B-Complex &amp; L-Lysine Tonic 200ml</div>
+                    <div class="product-spec">Health &amp; Immunity Syrup • 200ml Bottle in Individual Printed Box</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-SYR-11</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2011.%20Vitamin%20B-Complex%20Tonic%20200ml%20(SAS-SYR-11)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Vitamin%20B-Complex%20Tonic%20200ml%20(SAS-SYR-11)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 12 -->
+            <div class="product-card" data-category="Syrups">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Syrups</span><span class="product-num">#12 / 20</span></div>
+                    <div class="product-title">Magaldrate &amp; Simethicone Antacid Gel 170ml</div>
+                    <div class="product-spec">Gastrointestinal Relief • Mint Flavor Suspension • Leak-Proof Export Bottle</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-SYR-12</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2012.%20Antacid%20Oral%20Suspension%20170ml%20(SAS-SYR-12)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Antacid%20Oral%20Suspension%20170ml%20(SAS-SYR-12)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 13 -->
+            <div class="product-card" data-category="Ointments">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Ointments</span><span class="product-num">#13 / 20</span></div>
+                    <div class="product-title">Povidone-Iodine Antiseptic Ointment 5% w/w</div>
+                    <div class="product-spec">Topical Microbicidal • 15g / 20g Laminated Tube • Wound Care Export</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-ONT-13</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2013.%20Povidone-Iodine%20Ointment%205%25%20(SAS-ONT-13)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Povidone-Iodine%20Ointment%205%25%20(SAS-ONT-13)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 14 -->
+            <div class="product-card" data-category="Ointments">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Ointments</span><span class="product-num">#14 / 20</span></div>
+                    <div class="product-title">Clotrimazole Antifungal Cream 1% w/w</div>
+                    <div class="product-spec">Dermatological Antifungal • 15g / 30g Aluminum/Lami Tube • Cartoned</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-ONT-14</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2014.%20Clotrimazole%20Cream%201%25%20(SAS-ONT-14)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Clotrimazole%20Cream%201%25%20(SAS-ONT-14)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 15 -->
+            <div class="product-card" data-category="Ointments">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Ointments</span><span class="product-num">#15 / 20</span></div>
+                    <div class="product-title">Diclofenac Diethylamine Pain Relief Gel</div>
+                    <div class="product-spec">Topical Analgesic &amp; Anti-inflammatory • 30g Tube • Fast Absorption</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-ONT-15</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2015.%20Diclofenac%20Pain%20Relief%20Gel%2030g%20(SAS-ONT-15)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Diclofenac%20Pain%20Relief%20Gel%2030g%20(SAS-ONT-15)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 16 -->
+            <div class="product-card" data-category="Ointments">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Ointments</span><span class="product-num">#16 / 20</span></div>
+                    <div class="product-title">Mupirocin Topical Antibacterial Ointment 2%</div>
+                    <div class="product-spec">Skin Infection Treatment • 5g / 15g Sterile Sealed Tube • Export Grade</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-ONT-16</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2016.%20Mupirocin%20Ointment%202%25%20(SAS-ONT-16)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Mupirocin%20Ointment%202%25%20(SAS-ONT-16)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 17 -->
+            <div class="product-card" data-category="Surgicals">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Surgicals</span><span class="product-num">#17 / 20</span></div>
+                    <div class="product-title">Sterile Latex Surgical &amp; Examination Gloves</div>
+                    <div class="product-spec">Powdered &amp; Powder-Free • Sizes 6.0 to 8.5 • EO Sterilized Pairs</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-SUR-17</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2017.%20Sterile%20Surgical%20Gloves%20(SAS-SUR-17)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Sterile%20Surgical%20Gloves%20(SAS-SUR-17)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 18 -->
+            <div class="product-card" data-category="Surgicals">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Surgicals</span><span class="product-num">#18 / 20</span></div>
+                    <div class="product-title">Disposable Sterile Syringes with Needle</div>
+                    <div class="product-spec">2ml, 5ml, 10ml Luer Lock / Luer Slip • Non-Toxic, Pyrogen-Free</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-SUR-18</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2018.%20Disposable%20Sterile%20Syringes%20(SAS-SUR-18)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Disposable%20Sterile%20Syringes%20(SAS-SUR-18)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 19 -->
+            <div class="product-card" data-category="Surgicals">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Surgicals</span><span class="product-num">#19 / 20</span></div>
+                    <div class="product-title">3-Ply Non-Woven Disposable Surgical Masks</div>
+                    <div class="product-spec">Melt-Blown Filter • Elastic Earloops &amp; Nose Pin • Box of 50 Masks</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-SUR-19</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2019.%203-Ply%20Surgical%20Masks%20(SAS-SUR-19)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%203-Ply%20Surgical%20Masks%20(SAS-SUR-19)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 20 -->
+            <div class="product-card" data-category="Surgicals">
+                <div>
+                    <div class="product-header-row"><span class="product-cat">Surgicals</span><span class="product-num">#20 / 20</span></div>
+                    <div class="product-title">Sterile Absorbent Cotton Gauze Swabs &amp; Bandages</div>
+                    <div class="product-spec">100% Bleached Cotton BP/USP • 7.5x7.5cm &amp; 10x10cm • Hospital Grade</div>
+                </div>
+                <div class="product-footer">
+                    <span class="product-code">SAS-SUR-20</span>
+                    <div class="product-actions">
+                        <a href="https://wa.me/917904983451?text=Inquiry%20for%2020.%20Sterile%20Gauze%20Swabs%20%26%20Bandages%20(SAS-SUR-20)" target="_blank" rel="noopener noreferrer" class="btn-inquire-sm">WhatsApp</a>
+                        <a href="mailto:seaairskyenterprises@gmail.com?subject=Quote%20Request:%20Sterile%20Gauze%20Swabs%20%26%20Bandages%20(SAS-SUR-20)" class="btn-email-sm">Email</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality & Export Compliance -->
+    <section id="compliance" class="compliance-bg">
+        <div class="section-header">
+            <h2>Why Partner With Sea Air Sky Enterprises?</h2>
+            <p>Based in Nilakkottai, Dindigul, Tamil Nadu, we bridge Indian pharmaceutical manufacturing excellence with reliable international logistics.</p>
+        </div>
+        <div class="compliance-grid">
+            <div class="compliance-card">
+                <h3>Licensed Merchant Exporter</h3>
+                <p>Operating with valid Wholesale Drug Licenses, Import-Export Code (IEC), and regulatory documentation for seamless customs clearance.</p>
+            </div>
+            <div class="compliance-card">
+                <h3>WHO-GMP Sourced Quality</h3>
+                <p>Every batch of tablets, capsules, syrups, ointments, and surgicals is sourced from certified facilities with full Certificate of Analysis (COA).</p>
+            </div>
+            <div class="compliance-card">
+                <h3>Sea, Air &amp; Land Dispatch</h3>
+                <p>Strategic proximity to Tuticorin Port, Chennai Port, and Madurai/Chennai International Airports for rapid global shipment.</p>
+            </div>
+            <div class="compliance-card">
+                <h3>Flexible Buyer Support</h3>
+                <p>Support for consolidated multi-product shipments, custom export labeling, neutral packaging, and competitive FOB/CIF quotations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Instant WhatsApp / Email Inquiry -->
+    <section id="contact">
+        <div class="section-header">
+            <h2>Request an Export Quotation</h2>
+            <p>Send your product list and destination port directly via WhatsApp or Email to our export desk.</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Sea Air Sky Enterprises</h3>
+                <p style="color: var(--text-muted); margin-bottom: 18px;">Pharmaceutical &amp; Surgical Merchant Exporters</p>
+                
+                <div class="contact-detail">
+                    <strong>Registered Office Address</strong>
+                    <span>Nilakkottai, Dindigul District,<br>Tamil Nadu, India</span>
+                </div>
+                <div class="contact-detail">
+                    <strong>Phone &amp; WhatsApp Connect</strong>
+                    <span><a href="tel:+917904983451">+91 79049 83451</a></span>
+                </div>
+                <div class="contact-detail">
+                    <strong>Official Email Address</strong>
+                    <span><a href="mailto:seaairskyenterprises@gmail.com">seaairskyenterprises@gmail.com</a></span>
+                </div>
+                <div class="contact-detail">
+                    <strong>Export Categories</strong>
+                    <span>Tablets • Capsules • Syrups • Ointments • Surgical Items</span>
+                </div>
+                <div class="contact-cta-group">
+                    <a href="https://wa.me/917904983451?text=Hello%20Sea%20Air%20Sky%20Enterprises,%20I%20want%20to%20discuss%20an%20export%20order." target="_blank" rel="noopener noreferrer" class="btn-whatsapp">WhatsApp Us</a>
+                    <a href="mailto:seaairskyenterprises@gmail.com?subject=Export%20Order%20Inquiry" class="btn-primary">Send Email</a>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form id="quoteForm">
+                    <input type="text" id="buyerName" placeholder="Your Name / Company Name *" required>
+                    <input type="text" id="buyerCountry" placeholder="Destination Country &amp; Port *" required>
+                    <select id="productCategory">
+                        <option value="All / Multiple Categories">Select Product Category</option>
+                        <option value="Tablets">Tablets</option>
+                        <option value="Capsules">Capsules</option>
+                        <option value="Syrups">Syrups</option>
+                        <option value="Ointments">Ointments</option>
+                        <option value="Surgicals">Surgical Items</option>
+                    </select>
+                    <textarea id="buyerMessage" rows="4" placeholder="List required products, quantities, and preferred shipping term (FOB / CIF) *" required></textarea>
+                    <div class="form-btn-row">
+                        <button type="button" onclick="sendWhatsAppQuote()" class="btn-whatsapp" style="border:none; cursor:pointer; justify-content:center;">Send via WhatsApp</button>
+                        <button type="button" onclick="sendEmailQuote()" class="btn-primary">Send via Email</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>SEA AIR SKY ENTERPRISES</h4>
+                <p style="font-size: 0.9rem;">Trusted merchant exporter of pharmaceutical formulations and surgical disposables from Nilakkottai, Dindigul, Tamil Nadu, India.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">20 Export Products</a></li>
+                    <li><a href="#compliance">Quality &amp; Compliance</a></li>
+                    <li><a href="#contact">Request Quote</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Product Lines</h4>
+                <ul>
+                    <li>Pharmaceutical Tablets (4)</li>
+                    <li>Hard &amp; Softgel Capsules (4)</li>
+                    <li>Oral Syrups &amp; Suspensions (4)</li>
+                    <li>Topical Ointments &amp; Creams (4)</li>
+                    <li>Surgical &amp; Medical Consumables (4)</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Details</h4>
+                <ul>
+                    <li>Nilakkottai, Dindigul, Tamil Nadu, India</li>
+                    <li>Phone / WhatsApp: <a href="tel:+917904983451">+91 79049 83451</a></li>
+                    <li>Email: <a href="mailto:seaairskyenterprises@gmail.com">seaairskyenterprises@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Sea Air Sky Enterprises. All Rights Reserved. | Nilakkottai, Dindigul, Tamil Nadu, India.
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917904983451?text=Hello%20Sea%20Air%20Sky%20Enterprises,%20I%20would%20like%20to%20request%20an%20export%20quote." target="_blank" rel="noopener noreferrer" class="float-wa">
+        WhatsApp: +91 79049 83451
+    </a>
+
+    <script>
+        let currentCategory = 'all';
+
+        function setCategory(category, btn) {
+            currentCategory = category;
+            const buttons = document.querySelectorAll('.filter-btn');
+            for (let i = 0; i < buttons.length; i++) {
+                buttons[i].classList.remove('active');
+            }
+            btn.classList.add('active');
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const searchInput = document.getElementById('productSearch').value.toLowerCase().trim();
+            const cards = document.querySelectorAll('.product-card');
+            
+            for (let i = 0; i < cards.length; i++) {
+                const card = cards[i];
+                const cardCat = card.getAttribute('data-category');
+                const cardText = card.textContent.toLowerCase();
+                
+                const matchesCategory = (currentCategory === 'all' || cardCat === currentCategory);
+                const matchesSearch = (searchInput === '' || cardText.indexOf(searchInput) !== -1);
+                
+                if (matchesCategory && matchesSearch) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            }
+        }
+
+        function sendWhatsAppQuote() {
+            const name = document.getElementById('buyerName').value.trim();
+            const country = document.getElementById('buyerCountry').value.trim();
+            const category = document.getElementById('productCategory').value;
+            const message = document.getElementById('buyerMessage').value.trim();
+            
+            if (!name || !country || !message) {
+                alert('Please fill in your Name, Destination Country/Port, and Required Products.');
+                return;
+            }
+            
+            const text = 'Hello Sea Air Sky Enterprises,%0A*Export Inquiry*%0A*Buyer:* ' + encodeURIComponent(name) + '%0A*Destination:* ' + encodeURIComponent(country) + '%0A*Category:* ' + encodeURIComponent(category) + '%0A*Requirements:* ' + encodeURIComponent(message);
+            window.open('https://wa.me/917904983451?text=' + text, '_blank');
+        }
+
+        function sendEmailQuote() {
+            const name = document.getElementById('buyerName').value.trim();
+            const country = document.getElementById('buyerCountry').value.trim();
+            const category = document.getElementById('productCategory').value;
+            const message = document.getElementById('buyerMessage').value.trim();
+            
+            if (!name || !country || !message) {
+                alert('Please fill in your Name, Destination Country/Port, and Required Products.');
+                return;
+            }
+            
+            const subject = encodeURIComponent('Export Quotation Request from ' + name + ' (' + country + ')');
+            const body = encodeURIComponent('Buyer / Company: ' + name + '\nDestination Country & Port: ' + country + '\nCategory: ' + category + '\n\nRequirements:\n' + message);
+            window.location.href = 'mailto:seaairskyenterprises@gmail.com?subject=' + subject + '&body=' + body;
+        }
+    </script>
+</body>
+</html>
